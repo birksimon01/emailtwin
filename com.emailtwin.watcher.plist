@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.emailtwin.watcher</string>
+
+    <!-- Edit both paths for your machine before installing -->
+    <key>WorkingDirectory</key>
+    <string>/Users/YOURNAME/emailtwin</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/YOURNAME/emailtwin/.venv/bin/python</string>
+        <string>cli.py</string>
+        <string>watch</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>logs/launchd-stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>logs/launchd-stderr.log</string>
+</dict>
+</plist>

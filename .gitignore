@@ -1,0 +1,21 @@
+# Personal data — never commit the corpus, drafts, or credentials
+data/*
+!data/.gitkeep
+credentials/*
+!credentials/.gitkeep
+logs/*
+!logs/.gitkeep
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Editors
+.DS_Store
+.idea/
+.vscode/
